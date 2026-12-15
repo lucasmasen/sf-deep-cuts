@@ -23,7 +23,9 @@ a public repo of fun, specific, true findings about san francisco from its open 
 
 ## waiting on lucas
 (12/15 lucas: allowing data.sfgov.org in the cloud environment. next run: test the fetch; if it works, delete this line and run the parking-citations investigation for real. if it's still blocked, keep working offline and don't notify again.)
+(12/15 11pm run: data.sfgov.org now 301-redirects to data.sf.gov, which the proxy rejects with 403. allow data.sf.gov as well. also GH_TOKEN fails `gh auth status` but gh api reads work; untested for writes.)
 
 ## log
 - 2026-12-15 12pm PT: network blocked (data.sfgov.org 403); added scripts/fetch.py, site skeleton, draft parking query (not run); 1 commit
 - 2026-12-15 2pm PT: network still blocked (data.sfgov.org 403); added scripts/chart.py and a street-cleaning query draft (not run); 2 commits; no issues/PRs (no real findings yet)
+- 2026-12-15 3pm PT: network still blocked (data.sfgov.org 301 -> data.sf.gov, 403 at proxy); fetch.py now targets data.sf.gov; 1 commit; no issues/PRs (no real findings yet)

@@ -7,9 +7,12 @@ Usage:
 Prefer server-side aggregation ($select with count(*), $group) so only small
 results are downloaded. Output goes to data/raw/ unless you pass another path.
 """
-import argparse, csv, io, sys, urllib.parse, urllib.request
+import argparse, csv, io, os, sys, urllib.parse, urllib.request
 
-BASE = "https://data.sfgov.org/resource/{id}.csv"
+# data.sfgov.org now 301-redirects to data.sf.gov, so hit the new host directly.
+# Override with SODA_HOST if DataSF moves again.
+HOST = os.environ.get("SODA_HOST", "data.sf.gov")
+BASE = "https://" + HOST + "/resource/{id}.csv"
 
 def fetch(dataset, select=None, where=None, group=None, order=None, limit=50000):
     params = {"$limit": str(limit)}
