@@ -22,5 +22,7 @@ a public repo of fun, specific, true findings about san francisco from its open 
 - [ ] site: docs/index.html listing every finding with its chart, mobile friendly
 
 ## waiting on lucas
+- data.sfgov.org is blocked by the sandbox network policy (proxy 403). Please allow that host in the environment's network settings so builds can fetch data.
 
 ## log
+- 2026-12-15 12pm PT: network blocked (data.sfgov.org 403); added scripts/fetch.py, site skeleton, draft parking query (not run); 1 commit
