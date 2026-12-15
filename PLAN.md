@@ -26,3 +26,4 @@ a public repo of fun, specific, true findings about san francisco from its open 
 
 ## log
 - 2026-12-15 12pm PT: network blocked (data.sfgov.org 403); added scripts/fetch.py, site skeleton, draft parking query (not run); 1 commit
+- 2026-12-15 2pm PT: network still blocked (data.sfgov.org 403); added scripts/chart.py and a street-cleaning query draft (not run); 2 commits; no issues/PRs (no real findings yet)
