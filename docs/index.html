@@ -11,4 +11,22 @@ img{max-width:100%;height:auto}
 <p>Fun, specific findings about San Francisco from its open data, with the SQL to prove it.</p>
 <div id="findings"><p><em>First findings land here soon.</em></p></div>
 <footer><p>Data: <a href="https://datasf.org/opendata/">DataSF</a>. Built with Claude Code.</p></footer>
+<script>
+// Each finished finding is one entry in findings.json:
+// {"title","answer","chart":"charts/x.png","readme":"url","sql":"url"}
+fetch("findings.json").then(r=>r.json()).then(list=>{
+  if(!list.length) return;
+  const box=document.getElementById("findings"); box.textContent="";
+  for(const f of list){
+    const d=document.createElement("div"); d.className="card";
+    const h=document.createElement("h2"); h.textContent=f.title;
+    const p=document.createElement("p"); p.textContent=f.answer;
+    d.append(h,p);
+    if(f.chart){const i=document.createElement("img"); i.src=f.chart; i.alt=f.title; d.append(i);}
+    const l=document.createElement("p");
+    for(const [k,u] of [["write-up",f.readme],["sql",f.sql]]) if(u){const a=document.createElement("a"); a.href=u; a.textContent=k; l.append(a," ");}
+    d.append(l); box.append(d);
+  }
+}).catch(()=>{});
+</script>
 </body></html>
