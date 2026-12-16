@@ -29,3 +29,4 @@ a public repo of fun, specific, true findings about san francisco from its open 
 - 2026-12-15 2pm PT: network still blocked (data.sfgov.org 403); added scripts/chart.py and a street-cleaning query draft (not run); 2 commits; no issues/PRs (no real findings yet)
 - 2026-12-15 3pm PT: network still blocked (data.sfgov.org 301 -> data.sf.gov, 403 at proxy); fetch.py now targets data.sf.gov; 1 commit; no issues/PRs (no real findings yet)
 - 2026-12-16 1am PT: data.sf.gov still 403 at proxy (GitHub reachable); site now renders from docs/findings.json; 1 commit; no issues/PRs (no real findings yet)
+- 2026-12-16 5am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301 -> blocked); no new work possible without data; 1 commit (this log); no issues/PRs
