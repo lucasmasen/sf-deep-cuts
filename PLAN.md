@@ -11,74 +11,20 @@ a public repo of fun, specific, true findings about san francisco from its open 
 - original writing and charts only.
 
 ## investigations (in order; split each into small commits: fetch, clean, query, answer, chart, site entry)
-- [ ] the most ticketed block in sf, the worst hour to park there, and how much it costs drivers a year (parking citations)
-- [ ] street cleaning: which neighborhood pays the most in street-cleaning tickets per car
+- [x] the most ticketed block in sf, the worst hour to park there, and how much it costs drivers a year (parking citations)
+- [x] street cleaning: how much of all ticketing it is, when and where
+- [x] the quietest day of the year
+- [ ] street cleaning tickets per car (needs a good count of cars by neighborhood)
 - [ ] 311 heat map: what each neighborhood complains about most, and the weirdest complaint categories
 - [ ] muni: which line is late most often, and at what time of day
 - [ ] the city's trees: most common species by neighborhood, the oldest planted trees, the rarest ones
 - [ ] film sf: every movie scene filmed in the city, by neighborhood and decade
 - [ ] towed: where and when cars get towed most
 - [ ] building permits: the neighborhoods remodeling the fastest
-- [ ] site: docs/index.html listing every finding with its chart, mobile friendly
+- [x] site: docs/index.html listing every finding with its charts, mobile friendly
 
 ## waiting on lucas
-(12/15 4pm lucas: data.sf.gov is now allowed too. next run: test the fetch; if it works, delete this line and run the parking-citations investigation for real with its issue and PR. if still blocked, keep working offline and don't notify again.)
+nothing right now.
 
 ## log
-- 2026-12-15 12pm PT: network blocked (data.sfgov.org 403); added scripts/fetch.py, site skeleton, draft parking query (not run); 1 commit
-- 2026-12-15 2pm PT: network still blocked (data.sfgov.org 403); added scripts/chart.py and a street-cleaning query draft (not run); 2 commits; no issues/PRs (no real findings yet)
-- 2026-12-15 3pm PT: network still blocked (data.sfgov.org 301 -> data.sf.gov, 403 at proxy); fetch.py now targets data.sf.gov; 1 commit; no issues/PRs (no real findings yet)
-- 2026-12-16 1am PT: data.sf.gov still 403 at proxy (GitHub reachable); site now renders from docs/findings.json; 1 commit; no issues/PRs (no real findings yet)
-- 2026-12-16 5am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301 -> blocked); no new work possible without data; 1 commit (this log); no issues/PRs
-- 2026-12-16 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token invalid in sandbox (GH_TOKEN) but API reads work; no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-16 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-16 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-17 5am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-17 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-17 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-17 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-18 5am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-18 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-18 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-18 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-18 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-19 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid (REST API push access works), no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-19 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid (REST API push access works), no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-19 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-19 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-20 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-20 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-20 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-20 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-21 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-21 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid (REST API works), no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-21 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-21 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-22 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-22 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-22 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-22 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-23 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-23 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-23 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-23 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-24 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-24 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-24 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-24 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-25 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-25 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-25 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-25 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-26 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-26 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-26 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-26 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-27 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-28 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-28 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-28 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-28 9pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-29 9am PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-29 1pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
-- 2026-12-29 5pm PT: data.sf.gov still 403 at proxy (data.sfgov.org 301); gh token still invalid, no data work possible, no notification per 12/15 instruction; 1 commit (this log); no issues/PRs
+- 2026-12-29 6pm PT: built from lucas's mac, where the data site is reachable. three findings run for real, charts drawn in sql, site live. the cloud builder is paused: its sandbox could not reach data.sf.gov from 12/15 to 12/29.
