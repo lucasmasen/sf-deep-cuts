@@ -5,7 +5,7 @@ San Francisco wrote 1,272,816 parking tickets in a year. This asks that data odd
 | Question | Answer |
 |---|---|
 | [Which block gets the most tickets?](findings/parking-citations) | The first block of Drumm Street, 8,502 of them |
-| [What are most tickets for?](findings/street-cleaning) | Street cleaning, 39% |
+| [What's the most common ticket?](findings/street-cleaning) | Street cleaning, 39% of them all |
 | [Which day is quietest?](findings/quietest-day) | Thanksgiving, 164 in the whole city |
 
 ![Tickets on the ten most ticketed blocks](docs/charts/top-blocks.svg)

@@ -10,7 +10,8 @@ CREATE OR REPLACE TEMP MACRO svg_open(w, h, title) AS
 CREATE OR REPLACE TEMP MACRO bar_right(x, y, len, thick) AS
   '<path class="b" d="M' || x || ' ' || y || 'h' || greatest(len - 4, 0) || 'q4 0 4 4v' || (thick - 8) || 'q0 4 -4 4h-' || greatest(len - 4, 0) || 'z">';
 CREATE OR REPLACE TEMP MACRO bar_up(x, base, len, thick) AS
-  '<path class="b" d="M' || x || ' ' || base || 'v-' || greatest(len - 3, 0) || 'q0 -3 3 -3h' || (thick - 6) || 'q3 0 3 3v' || greatest(len - 3, 0) || 'z">';
+  '<path class="b" d="M' || x || ' ' || base || 'v-' || greatest(len - 3, 0) || 'q0 -' || least(len, 3) || ' 3 -' || least(len, 3)
+  || 'h' || (thick - 6) || 'q3 0 3 ' || least(len, 3) || 'v' || greatest(len - 3, 0) || 'z">';
 
 -- horizontal bars, one row each, value at the tip
 CREATE OR REPLACE TEMP MACRO bar_chart(tbl, title) AS TABLE
